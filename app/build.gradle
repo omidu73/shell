@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'app.wpab.shell'          // do NOT change: manifest uses the full class name
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.example.wpabshell'   // placeholder replaced by the plugin
+        minSdk 21
+        targetSdk 29                    // keeps v1 (JAR) signing valid on Android 11+
+        versionCode 1
+        versionName '1.0'
+    }
+    buildTypes { release { minifyEnabled false; shrinkResources false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    lint { abortOnError false; checkReleaseBuilds false }
+}
